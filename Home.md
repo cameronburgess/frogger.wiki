@@ -54,3 +54,5 @@ The modules “_VGA_Controller_” and “_clock_converter_” (originally named
 ![](https://github.com/cameronburgess/frogger/blob/master/level_1_screenshot.jpg)
 
 ## Level 2 Initial Layout
+
+![](https://github.com/cameronburgess/frogger/blob/master/level_2_screenshot.jpg)
