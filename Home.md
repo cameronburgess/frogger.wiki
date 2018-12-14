@@ -48,3 +48,9 @@ The modules “_VGA_Controller_” and “_clock_converter_” (originally named
 ## Victory Screen
 
 ![](https://github.com/cameronburgess/frogger/blob/master/win_screenshot.jpg)
+
+## Level 1 Initial Layout
+
+![](https://github.com/cameronburgess/frogger/blob/master/level_1_screenshot.jpg)
+
+## Level 2 Initial Layout
