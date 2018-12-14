@@ -41,6 +41,10 @@ In conclusion, this project created a game that is similar to the classic arcade
 The modules “_VGA_Controller_” and “_clock_converter_” (originally named “_Clks_Generator_”) were borrowed from a project on GitHub called **snake-game-FPGA-Verilog** (https://github.com/mohamedAlmorsi/snake-game-FPGA-Verilog). This project enabled me to display objects on the vga monitor, and inspired me to create individual .v files for my different modules (which let me test them independently without messing with the functionality of my top function).
 
 # **Pictures of Project Features**
-## "Game Over" Screen
+## Game Over Screen
 
 ![](https://github.com/cameronburgess/frogger/blob/master/game_over_screenshot.jpg)
+
+## Victory Screen
+
+![](https://github.com/cameronburgess/frogger/blob/master/win_screenshot.jpg)
